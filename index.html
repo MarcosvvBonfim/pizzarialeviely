@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pizzaria Leviely | Delivery de pizza em Guarulhos</title>
+<meta name="description" content="Pizzaria Leviely: delivery de pizza no Jardim Crepúsculo e região, em Guarulhos. Mais de 40 sabores salgados, pizzas doces e bordas recheadas. Peça pelo WhatsApp (11) 98550-2509.">
+<meta property="og:title" content="Pizzaria Leviely | Delivery de pizza em Guarulhos">
+<meta property="og:description" content="Mais de 40 sabores, pizzas doces e bordas recheadas. Peça pelo WhatsApp (11) 98550-2509.">
+<meta property="og:image" content="https://img0.didiglobal.com/static/soda_public/img_65aefca3e7bdfbad1ce48cfb690adf14.png">
+<meta property="og:type" content="restaurant">
+<meta name="theme-color" content="#120b0b">
+<link rel="icon" href="https://img0.didiglobal.com/static/soda_public/img_63ca1f91f2122b039000d27d5612fe9f.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Pizzaria Leviely",
+  "servesCuisine": "Pizza",
+  "telephone": "+55-11-98550-2509",
+  "image": "https://img0.didiglobal.com/static/soda_public/img_65aefca3e7bdfbad1ce48cfb690adf14.png",
+  "logo": "https://img0.didiglobal.com/static/soda_public/img_63ca1f91f2122b039000d27d5612fe9f.png",
+  "address": {"@type": "PostalAddress", "addressLocality": "Guarulhos", "addressRegion": "SP", "addressCountry": "BR"},
+  "areaServed": ["Jardim Crepúsculo","Vila Rio de Janeiro","Jardim Las Vegas","Parque Continental I","Parque Continental II","Jardim Palmira","Jardim do Papai","Jardim Rosa de França","Vila Rosália","Jardim Flor da Montanha","Jardim Santa Mena","Jardim Santa Clara","Torres Tibagy","Jardim Cocaia","Jardim Bela Vista","Jardim Testae","Jardim Rossi","Macedo","Vila Flórida"],
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "18:30", "closes": "23:30"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday","Sunday"], "opens": "18:30", "closes": "01:00"}
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#120b0b; --bg2:#1c1111; --card:#231515; --line:#3a2323;
+    --wine:#8e1b24; --wine2:#b02631; --gold:#e3b23c; --cream:#f6ead8; --muted:#c9b8a3;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--cream);line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  .serif{font-family:Georgia,"Times New Roman",serif}
+
+  header.top{position:sticky;top:0;z-index:10;background:rgba(18,11,11,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:.5px}
+  .brand img{width:40px;height:40px;border-radius:50%;object-fit:cover;background:#000}
+  nav a{text-decoration:none;color:var(--muted);margin-left:18px;font-size:15px}
+  nav a:hover{color:var(--gold)}
+  @media (max-width:640px){nav .hide-sm{display:none}}
+
+  .hero{position:relative;min-height:520px;display:flex;align-items:center;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:url("https://img0.didiglobal.com/static/soda_public/img_65aefca3e7bdfbad1ce48cfb690adf14.png") center/cover no-repeat;filter:saturate(1.05)}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,11,11,.96) 0%,rgba(18,11,11,.82) 45%,rgba(18,11,11,.35) 100%)}
+  .hero .wrap{position:relative;z-index:1;padding:64px 20px}
+  .hero .logo{width:112px;height:112px;border-radius:50%;object-fit:cover;background:#000;border:3px solid var(--gold);margin-bottom:22px}
+  .hero h1{font-size:clamp(34px,6vw,56px);line-height:1.08;max-width:620px}
+  .hero h1 span{color:var(--gold)}
+  .hero p.lead{font-size:clamp(17px,2.4vw,20px);color:var(--muted);max-width:520px;margin:16px 0 28px}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;transition:transform .15s ease,background .15s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-wa{background:#1fa855;color:#fff}
+  .btn-wa:hover{background:#25bd61}
+  .btn-ghost{border:1.5px solid var(--gold);color:var(--gold)}
+  .btn svg{width:20px;height:20px;fill:currentColor}
+
+  .strip{background:var(--wine);color:#fff}
+  .strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:22px 20px;text-align:center}
+  .strip b{display:block;font-size:20px}
+  .strip small{opacity:.85}
+  @media (max-width:640px){.strip .wrap{grid-template-columns:1fr;gap:10px}}
+
+  section{padding:72px 0;border-bottom:1px solid var(--line)}
+  section:nth-of-type(even){background:var(--bg2)}
+  h2{font-size:clamp(28px,4vw,38px);margin-bottom:8px}
+  h2 + p.sub{color:var(--muted);margin-bottom:32px}
+  h3{font-size:20px;color:var(--gold);margin:28px 0 14px}
+
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:15px}
+  .chip.star{border-color:var(--gold);color:var(--gold)}
+
+  .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media (max-width:640px){.grid2{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .card b{display:block;margin-bottom:2px}
+  .card span{color:var(--muted);font-size:15px}
+
+  .sizes{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:8px}
+  @media (max-width:640px){.sizes{grid-template-columns:1fr}}
+
+  table.hours{width:100%;max-width:520px;border-collapse:collapse;font-size:17px}
+  table.hours td{padding:14px 0;border-bottom:1px solid var(--line)}
+  table.hours td:last-child{text-align:right;color:var(--gold);font-weight:700}
+  #status{display:inline-block;margin-top:18px;padding:6px 14px;border-radius:999px;font-weight:700;font-size:14px;background:var(--card);border:1px solid var(--line)}
+
+  .cta{text-align:center}
+  .cta p{color:var(--muted);margin:10px auto 26px;max-width:520px}
+  .cta .btns{justify-content:center}
+
+  footer{padding:36px 0 90px;color:var(--muted);font-size:14px;text-align:center}
+  footer a{text-decoration:none;color:var(--gold)}
+
+  .fab{position:fixed;right:18px;bottom:18px;z-index:20;width:58px;height:58px;border-radius:50%;background:#1fa855;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+  .fab svg{width:30px;height:30px;fill:#fff}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="https://img0.didiglobal.com/static/soda_public/img_63ca1f91f2122b039000d27d5612fe9f.png" alt="Logo Pizzaria Leviely"> Pizzaria Leviely</a>
+    <nav>
+      <a href="#cardapio">Cardápio</a>
+      <a class="hide-sm" href="#horario">Horário</a>
+      <a class="hide-sm" href="#entrega">Entrega</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="hero">
+    <div class="wrap">
+      <img class="logo" src="https://img0.didiglobal.com/static/soda_public/img_63ca1f91f2122b039000d27d5612fe9f.png" alt="Logo Pizzaria Leviely">
+      <h1 class="serif">Pizza quentinha, <span>bem recheada</span>, na sua porta.</h1>
+      <p class="lead">Delivery de pizza no Jardim Crepúsculo e bairros vizinhos, em Guarulhos. Mais de 40 sabores salgados, pizzas doces e bordas recheadas.</p>
+      <div class="btns">
+        <a class="btn btn-wa" href="https://wa.me/5511985502509?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20na%20Pizzaria%20Leviely." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.03c-.24.68-1.42 1.3-1.95 1.35-.5.05-1.13.07-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.26-.29.57-.36.76-.36h.55c.18 0 .42-.07.65.5.24.58.82 2.01.89 2.15.07.15.12.32.02.51-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.46.12.63-.07.17-.19.72-.84.92-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+          Pedir pelo WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="#cardapio">Ver os sabores</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="strip">
+    <div class="wrap">
+      <div><b>(11) 98550-2509</b><small>WhatsApp e telefone</small></div>
+      <div><b>Todos os dias</b><small>a partir das 18h30</small></div>
+      <div><b>Só delivery</b><small>Guarulhos – SP</small></div>
+    </div>
+  </div>
+
+  <section id="cardapio">
+    <div class="wrap">
+      <h2 class="serif">Cardápio</h2>
+      <p class="sub">Pizza grande de 8 pedaços, com até 2 sabores. Consulte os preços e as promoções do dia pelo WhatsApp.</p>
+
+      <div class="sizes">
+        <div class="card"><b>Pizza grande · 8 pedaços</b><span>Até 2 sabores, salgados ou doces</span></div>
+        <div class="card"><b>Broto doce · 4 pedaços</b><span>Para fechar a noite com sobremesa</span></div>
+      </div>
+
+      <h3>Sabores salgados</h3>
+      <div class="chips">
+        <span class="chip star">Muçarela · o mais pedido</span>
+        <span class="chip">A Moda da Casa</span>
+        <span class="chip">A Moda do Pizzaiolo</span>
+        <span class="chip">Americana</span>
+        <span class="chip">Argentina</span>
+        <span class="chip">Atum</span>
+        <span class="chip">Atum com Catupiry</span>
+        <span class="chip">Atum com Muçarela</span>
+        <span class="chip">Bacon</span>
+        <span class="chip">Baiana</span>
+        <span class="chip">Batatosa</span>
+        <span class="chip">Bauru</span>
+        <span class="chip">Brasileira</span>
+        <span class="chip">Brócolis</span>
+        <span class="chip">Caipira</span>
+        <span class="chip">Calábria</span>
+        <span class="chip">Calabresa</span>
+        <span class="chip">Carne Seca</span>
+        <span class="chip">Delícia</span>
+        <span class="chip">Dois Queijos</span>
+        <span class="chip">Ferruccio</span>
+        <span class="chip">Frango com Catupiry</span>
+        <span class="chip">Frango Cream Cheese</span>
+        <span class="chip">Frango, Muçarela e Bacon</span>
+        <span class="chip">Frango Quatro Queijos</span>
+        <span class="chip">Lombo Canadense</span>
+        <span class="chip">Lombo com Catupiry</span>
+        <span class="chip">Marguerita</span>
+        <span class="chip">Milho com Catupiry</span>
+        <span class="chip">Milho com Muçarela</span>
+        <span class="chip">Napolitana</span>
+        <span class="chip">Palmito</span>
+        <span class="chip">Palmito com Catupiry</span>
+        <span class="chip">Pepperoni</span>
+        <span class="chip">Portuguesa</span>
+        <span class="chip">Quatro Queijos</span>
+        <span class="chip">Siciliana</span>
+        <span class="chip">Soft</span>
+        <span class="chip">Toscana</span>
+        <span class="chip">Três Queijos</span>
+      </div>
+
+      <h3>Pizzas doces</h3>
+      <div class="grid2">
+        <div class="card"><b>Brigadeiro</b><span>Chocolate ao leite e granulado</span></div>
+        <div class="card"><b>Prestígio</b><span>Chocolate ao leite e coco ralado</span></div>
+        <div class="card"><b>Banana Caramelada</b><span>Banana e chocolate branco</span></div>
+        <div class="card"><b>Dois Amores</b><span>Chocolate ao leite e chocolate branco</span></div>
+        <div class="card"><b>Oreo</b><span>Chocolate ao leite, chocolate branco e bolacha Oreo</span></div>
+        <div class="card"><b>M&amp;M's</b><span>Chocolate ao leite e M&amp;M's</span></div>
+        <div class="card"><b>Stikadinho</b><span>Chocolate ao leite e chocolate Stikadinho</span></div>
+        <div class="card"><b>Ouro Branco</b><span>Chocolate branco e bombom Ouro Branco</span></div>
+        <div class="card"><b>Sonho de Valsa</b><span>Chocolate ao leite e bombom Sonho de Valsa</span></div>
+        <div class="card"><b>Tentação</b><span>Chocolate ao leite e uva verde</span></div>
+      </div>
+
+      <h3>Bordas recheadas</h3>
+      <div class="chips">
+        <span class="chip">Requeijão</span>
+        <span class="chip">Catupiry</span>
+        <span class="chip">Cheddar</span>
+        <span class="chip">Muçarela</span>
+        <span class="chip">Chocolate ao leite</span>
+        <span class="chip">Chocolate branco</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="horario">
+    <div class="wrap">
+      <h2 class="serif">Horário de funcionamento</h2>
+      <p class="sub">Delivery todos os dias da semana.</p>
+      <table class="hours">
+        <tr><td>Segunda a quinta</td><td>18h30 às 23h30</td></tr>
+        <tr><td>Sexta, sábado e domingo</td><td>18h30 à 01h00</td></tr>
+      </table>
+      <span id="status" aria-live="polite"></span>
+    </div>
+  </section>
+
+  <section id="entrega">
+    <div class="wrap">
+      <h2 class="serif">Onde entregamos</h2>
+      <p class="sub">Entregamos num raio de cerca de 3 km a partir do Jardim Crepúsculo, em Guarulhos. Não achou seu bairro? Chame no WhatsApp que a gente confirma.</p>
+      <div class="chips">
+        <span class="chip">Jardim Crepúsculo</span>
+        <span class="chip">Vila Rio de Janeiro</span>
+        <span class="chip">Jardim Las Vegas</span>
+        <span class="chip">Parque Continental I</span>
+        <span class="chip">Parque Continental II</span>
+        <span class="chip">Jardim Palmira</span>
+        <span class="chip">Jardim do Papai</span>
+        <span class="chip">Jardim Rosa de França</span>
+        <span class="chip">Vila Rosália</span>
+        <span class="chip">Jardim Flor da Montanha</span>
+        <span class="chip">Jardim Santa Mena</span>
+        <span class="chip">Jardim Santa Clara</span>
+        <span class="chip">Torres Tibagy</span>
+        <span class="chip">Jardim Cocaia</span>
+        <span class="chip">Jardim Bela Vista</span>
+        <span class="chip">Jardim Testae</span>
+        <span class="chip">Jardim Rossi</span>
+        <span class="chip">Macedo</span>
+        <span class="chip">Vila Flórida</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <h2 class="serif">Bateu a fome?</h2>
+      <p>Mande seu pedido pelo WhatsApp e receba sua pizza quentinha em casa.</p>
+      <div class="btns">
+        <a class="btn btn-wa" href="https://wa.me/5511985502509?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20na%20Pizzaria%20Leviely." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+        <a class="btn btn-ghost" href="tel:+5511985502509">Ligar (11) 98550-2509</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Pizzaria Leviely</strong> · Delivery de pizza · Guarulhos – SP</p>
+    <p><a href="https://wa.me/5511985502509" target="_blank" rel="noopener">WhatsApp (11) 98550-2509</a></p>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/5511985502509?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20na%20Pizzaria%20Leviely." target="_blank" rel="noopener" aria-label="Pedir pelo WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.03c-.24.68-1.42 1.3-1.95 1.35-.5.05-1.13.07-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.26-.29.57-.36.76-.36h.55c.18 0 .42-.07.65.5.24.58.82 2.01.89 2.15.07.15.12.32.02.51-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.46.12.63-.07.17-.19.72-.84.92-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+</a>
+
+<script>
+  (function () {
+    var el = document.getElementById('status');
+    if (!el) return;
+    var parts = new Intl.DateTimeFormat('en-US', {timeZone: 'America/Sao_Paulo', weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false}).formatToParts(new Date());
+    var get = function (t) { return (parts.find(function (p) { return p.type === t; }) || {}).value; };
+    var days = {Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6};
+    var d = days[get('weekday')], h = parseInt(get('hour'), 10) % 24, m = parseInt(get('minute'), 10);
+    var mins = h * 60 + m, open = false;
+    var lateNight = function (day) { return day === 5 || day === 6 || day === 0; };
+    if (mins >= 18 * 60 + 30) {
+      open = lateNight(d) ? true : mins < 23 * 60 + 30;
+    } else if (mins < 60) {
+      open = lateNight((d + 6) % 7);
+    }
+    el.textContent = open ? 'Aberto agora' : 'Fechado agora · abrimos às 18h30';
+    el.style.color = open ? '#4ade80' : '#c9b8a3';
+  })();
+</script>
+</body>
+</html>
